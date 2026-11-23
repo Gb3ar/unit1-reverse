@@ -52,6 +52,11 @@ show the same straight-line shape.*
 
 You need Python 3.10 or newer.
 
+**Easiest way (Windows):** double-click **`run_all.bat`**. It sets
+everything up the first time, runs all three parts, and opens the graph.
+
+**Or by hand, in a terminal:**
+
 1. Create and activate a virtual environment.
    - Windows: `python -m venv .venv` then `.venv\Scripts\activate`
    - Mac/Linux: `python3 -m venv .venv` then `source .venv/bin/activate`
